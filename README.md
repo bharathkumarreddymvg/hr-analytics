@@ -4,7 +4,7 @@ This project predicts a candidate’s salary based on their experience, test sco
 
 🔍 Features
 
-ML-powered salary prediction
+ML-powered salary prediction.
 
 Clean frontend UI
 
